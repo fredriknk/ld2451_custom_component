@@ -94,7 +94,7 @@ void LD2451Component::process_frame_(const std::vector<uint8_t> &payload) {
     targets[i].valid = true;
     targets[i].angle = static_cast<int8_t>(payload[offset] - 0x80);
     targets[i].distance = payload[offset + 1];
-    targets[i].approaching = payload[offset + 2] == 0x01;
+    targets[i].approaching = payload[offset + 2] == 0x00;
     targets[i].speed = payload[offset + 3];
     targets[i].snr = payload[offset + 4];
   }
